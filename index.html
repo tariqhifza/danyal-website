@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danyal's Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Danyal's Website</h1>
+    <p>Buy the best products in the world</p>
+  </header>
+
+  <main>
+    <section id="login">
+      <h2>Enter Password</h2>
+      <form id="loginForm">
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <section id="products" class="hidden">
+      <h2>Products</h2>
+      <div id="productList"></div>
+    </section>
+
+    <section id="contact" class="hidden">
+      <h2>Contact</h2>
+      <div class="contact">
+        <p><strong>WhatsApp:</strong> +60102073129</p>
+        <p><strong>Email:</strong> danyal01020@gmail.com</p>
+      </div>
+    </section>
+
+    <section id="admin" class="hidden">
+      <h2>Admin Panel</h2>
+      <form id="adminLogin">
+        <input type="password" id="adminPassword" placeholder="Admin Password" required />
+        <button type="submit">Login</button>
+      </form>
+      <div id="adminTable" class="hidden">
+        <table>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Visitor</th>
+            <th>Date</th>
+          </tr>
+          <tbody id="adminData"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Danyal's Website. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
